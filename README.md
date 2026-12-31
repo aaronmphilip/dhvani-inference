@@ -38,4 +38,4 @@ curl -F "audio=@sample.wav" http://localhost:7860/analyze
 
 [The Docker image](./Dockerfile) defaults to `garystafford/wav2vec2-deepfake-voice-detector`. [The analyzer](./analyzer.py) loads it on demand, so the first analysis can take longer than a health check. Set `DHVANI_MODEL_ID` to select a compatible model. Point the frontend’s `DHVANI_BACKEND_URL` at the deployed service.
 
-A score is a model estimate. It cannot verify a speaker’s identity. I’d test short, compressed and noisy clips separately and log the model ID alongside every result.
+A score is a model estimate. It cannot verify a speaker’s identity.
